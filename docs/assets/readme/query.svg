@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420" font-family="Segoe UI,Arial">
+<rect width="800" height="420" rx="16" fill="#0d1b2a"/>
+<text x="30" y="45" fill="#f4c430" font-size="20" font-weight="600">Query the result</text>
+<rect x="30" y="70" width="360" height="320" rx="10" fill="#1b263b"/>
+<rect x="410" y="70" width="360" height="320" rx="10" fill="#1b263b"/>
+<text x="50" y="105" fill="#cfe1f5" font-size="14" font-family="Consolas,monospace">$ python scripts/query_warehouse.py</text>
+<text x="50" y="131" fill="#cfe1f5" font-size="14" font-family="Consolas,monospace"></text>
+<text x="50" y="157" fill="#cfe1f5" font-size="14" font-family="Consolas,monospace">rpt_monthly_revenue</text>
+<text x="50" y="183" fill="#cfe1f5" font-size="14" font-family="Consolas,monospace">  month · orders · revenue</text>
+<text x="50" y="209" fill="#cfe1f5" font-size="14" font-family="Consolas,monospace">dim_customers</text>
+<text x="50" y="235" fill="#cfe1f5" font-size="14" font-family="Consolas,monospace">  top 5 by lifetime value</text>
+<text x="430" y="105" fill="#f4c430" font-size="14">Smoke test</text>
+<text x="430" y="131" fill="#cfe1f5" font-size="14">Reads the built DuckDB file</text>
+<text x="430" y="157" fill="#cfe1f5" font-size="14">and prints the monthly report</text>
+<text x="430" y="183" fill="#cfe1f5" font-size="14">and top customers.</text>
+<text x="430" y="209" fill="#cfe1f5" font-size="14"></text>
+<text x="430" y="235" fill="#cfe1f5" font-size="14">Demo seed data only</text>
+</svg>
